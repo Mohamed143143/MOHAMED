@@ -1,0 +1,9 @@
+name: ping
+on:
+  push:
+    paths: [ '.ping' ]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo alive
